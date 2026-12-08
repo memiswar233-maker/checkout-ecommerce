@@ -13,10 +13,13 @@ function calcularSubtotal(itens) {
 }
 
 function contarItens(itens) {
-    // TODO: calcular a quantidade total
-    // de unidades presentes no carrinho.
+    let quantidade = 0;
 
-    return 0;
+    for (let item of itens) {
+        quantidade += item.quantidade;
+    }
+
+    return quantidade;
 }
 
 
