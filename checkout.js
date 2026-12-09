@@ -51,12 +51,9 @@ function aplicarCupom(subtotal, codigo) {
 function finalizarCompra(itens, codigoCupom) {
     const subtotal = calcularSubtotal(itens);
     const total = aplicarCupom(subtotal, codigoCupom);
-    const quantidade = 
-    const desconto
-    // TODO: calcular a quantidade total de itens.
-
-    // TODO: calcular o valor do desconto.
-
+    const quantidade = contarItens(itens);
+    const desconto = total - subtotal;
+    
     return {
         quantidadeItens: quantidade,
         subtotal: subtotal,
